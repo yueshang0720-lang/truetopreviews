@@ -1,13 +1,17 @@
 import Link from "next/link";
 import type { Product } from "@/types";
+import { getUi } from "@/lib/i18n";
 
 export function CategorySidebar({
   products,
   categoryName,
+  locale,
 }: {
   products: Product[];
   categoryName: string;
+  locale?: string;
 }) {
+  const ui = getUi(locale);
   const top3 = products.slice(0, 3);
   const rest = products.slice(3);
   const bestValue = [...products]
@@ -27,7 +31,7 @@ export function CategorySidebar({
           <div className="text-5xl mb-3">
             {categoryName.includes("Phone") ? "📱" :
              categoryName.includes("Laptop") ? "💻" :
-             categoryName.includes("Earbud") || categoryName.includes("Headphone") ? "🎧" :
+             categoryName.includes("Shokz") || categoryName.includes("Earbud") || categoryName.includes("Headphone") ? "🎧" :
              categoryName.includes("Vacuum") ? "🤖" :
              categoryName.includes("Air") ? "🌬️" :
              categoryName.includes("Coffee") ? "☕" :
@@ -37,10 +41,10 @@ export function CategorySidebar({
              categoryName.includes("Hosting") ? "🌐" : "⭐"}
           </div>
           <h3 className="font-bold text-lg leading-tight">
-            Best {categoryName} of 2026
+            {ui.heroTitle(categoryName)}
           </h3>
           <p className="text-white/70 text-xs mt-1">
-            {products.length} products tested &bull; Expert reviews
+            {ui.productsTested(products.length)}
           </p>
         </div>
       </div>
@@ -49,7 +53,7 @@ export function CategorySidebar({
       <div className="bg-white rounded-2xl border border-gray-200 overflow-hidden">
         <div className="bg-gradient-to-r from-brand-50 to-orange-50 px-4 py-3 border-b border-brand-100">
           <h3 className="font-bold text-brand-900 text-sm flex items-center gap-1.5">
-            <span>🏆</span> Top Picks
+            <span>🏆</span> {ui.topPicks}
           </h3>
         </div>
         <div className="divide-y divide-gray-100">
@@ -59,7 +63,6 @@ export function CategorySidebar({
               "bg-gray-50 text-gray-600 border-gray-200",
               "bg-orange-50 text-orange-600 border-orange-200",
             ];
-            const labels = ["Best Overall", "Runner Up", "Great Value"];
             return (
               <Link
                 key={p.slug}
@@ -75,7 +78,7 @@ export function CategorySidebar({
                   <div className="text-sm font-semibold text-slate-800 group-hover:text-brand-600 transition-colors truncate">
                     {p.name}
                   </div>
-                  <div className="text-xs text-slate-400">{labels[i]}</div>
+                  <div className="text-xs text-slate-400">{ui.topPickLabels[i]}</div>
                 </div>
                 <span className="flex-shrink-0 text-sm font-bold text-green-600">
                   {p.ratings.overall}
@@ -90,7 +93,7 @@ export function CategorySidebar({
       {bestValue.length > 0 && (
         <div className="bg-green-50/50 rounded-2xl border border-green-100 p-4">
           <h3 className="font-bold text-green-800 text-sm flex items-center gap-1.5 mb-3">
-            <span>💰</span> Best Value
+            <span>💰</span> {ui.bestValue}
           </h3>
           {bestValue.map((p) => (
             <Link
@@ -106,7 +109,7 @@ export function CategorySidebar({
               </div>
               <div className="text-right">
                 <div className="text-xs font-bold text-green-700">
-                  Score {p.ratings.pricing}/10
+                  {ui.scoreLabel} {p.ratings.pricing}/10
                 </div>
               </div>
             </Link>
@@ -120,7 +123,7 @@ export function CategorySidebar({
           href={`/compare/${topSlugs}`}
           className="block w-full text-center px-4 py-3 bg-brand-600 text-white text-sm font-semibold rounded-2xl hover:bg-brand-700 transition-colors shadow-sm"
         >
-          Compare Top 3 Side-by-Side
+          {ui.compareTop3}
         </Link>
       )}
 
@@ -129,7 +132,7 @@ export function CategorySidebar({
         <div className="bg-white rounded-2xl border border-gray-200 overflow-hidden">
           <div className="px-4 py-3 border-b border-gray-100 bg-slate-50/50">
             <h3 className="font-bold text-slate-800 text-sm">
-              Also Reviewed
+              {ui.alsoReviewed}
             </h3>
           </div>
           <div className="divide-y divide-gray-50">
@@ -154,26 +157,18 @@ export function CategorySidebar({
       {/* How We Rate */}
       <div className="bg-white rounded-2xl border border-gray-200 p-4">
         <h3 className="font-bold text-slate-800 text-sm mb-3 flex items-center gap-1.5">
-          <span>📊</span> How We Rate
+          <span>📊</span> {ui.howWeRate}
         </h3>
         <div className="space-y-2">
-          {[
-            { label: "Features", desc: "Capabilities and extras" },
-            { label: "Ease of Use", desc: "Setup and daily experience" },
-            { label: "Value", desc: "Cost vs what you get" },
-            { label: "Support", desc: "Help when you need it" },
-            { label: "Reliability", desc: "Consistency and durability" },
-          ].map((item) => (
-            <div key={item.label} className="flex items-center gap-2 text-xs">
+          {ui.rateLabels.map((label, idx) => (
+            <div key={label} className="flex items-center gap-2 text-xs">
               <span className="w-20 text-slate-500 flex-shrink-0">
-                {item.label}
+                {label}
               </span>
               <div className="flex-1 h-1.5 bg-gray-100 rounded-full overflow-hidden">
                 <div
                   className="h-full bg-brand-400 rounded-full"
-                  style={{
-                    width: `${Math.floor(50 + Math.random() * 45)}%`,
-                  }}
+                  style={{ width: `${[92, 88, 84, 80, 86][idx] ?? 80}%` }}
                 />
               </div>
             </div>
@@ -183,21 +178,21 @@ export function CategorySidebar({
           href="/how-we-test"
           className="mt-3 block text-xs text-brand-600 hover:text-brand-700 font-medium"
         >
-          Full testing methodology &rarr;
+          {ui.fullMethodology} &rarr;
         </Link>
       </div>
 
       {/* Quick Stats */}
       <div className="bg-slate-50 rounded-2xl p-4 border border-gray-200">
         <h3 className="font-bold text-slate-800 text-sm mb-3">
-          At a Glance
+          {ui.atAGlance}
         </h3>
         <div className="grid grid-cols-2 gap-3">
           <div className="bg-white rounded-xl p-3 text-center">
             <div className="text-lg font-extrabold text-brand-700">
               {products.length}
             </div>
-            <div className="text-[11px] text-slate-400 mt-0.5">Tested</div>
+            <div className="text-[11px] text-slate-400 mt-0.5">{ui.tested}</div>
           </div>
           <div className="bg-white rounded-xl p-3 text-center">
             <div className="text-lg font-extrabold text-green-600">
@@ -205,24 +200,25 @@ export function CategorySidebar({
                 ? Math.max(...products.map((p) => p.ratings.overall)).toFixed(1)
                 : "-"}
             </div>
-            <div className="text-[11px] text-slate-400 mt-0.5">Top Score</div>
+            <div className="text-[11px] text-slate-400 mt-0.5">{ui.topScore}</div>
           </div>
           <div className="bg-white rounded-xl p-3 text-center">
             <div className="text-lg font-extrabold text-amber-600">
               {products.length > 0
-                ? "$" + Math.round(
+                ? ui.currency +
+                  Math.round(
                     products.reduce((sum, p) => sum + p.pricing.startingPrice, 0) /
                       products.length
                   )
                 : "-"}
             </div>
-            <div className="text-[11px] text-slate-400 mt-0.5">Avg Price</div>
+            <div className="text-[11px] text-slate-400 mt-0.5">{ui.avgPrice}</div>
           </div>
           <div className="bg-white rounded-xl p-3 text-center">
             <div className="text-lg font-extrabold text-purple-600">
               {new Date().getFullYear()}
             </div>
-            <div className="text-[11px] text-slate-400 mt-0.5">Updated</div>
+            <div className="text-[11px] text-slate-400 mt-0.5">{ui.updated}</div>
           </div>
         </div>
       </div>

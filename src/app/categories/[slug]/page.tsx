@@ -7,6 +7,7 @@ import { ProductRankCard } from "@/components/category/ProductRankCard";
 import { CategorySidebar } from "@/components/category/CategorySidebar";
 import { loadCategory } from "@/lib/content/categories";
 import { loadProductsByCategory } from "@/lib/content/products";
+import { getUi } from "@/lib/i18n";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -36,15 +37,16 @@ export default async function CategoryPage({ params }: PageProps) {
   if (!category) notFound();
 
   const products = await loadProductsByCategory(slug);
+  const ui = getUi(category.locale);
 
   const breadcrumbs = [
-    { label: "Home", href: "/" },
+    { label: ui.home, href: "/" },
     { label: category.name, href: `/categories/${slug}` },
   ];
 
   return (
     <>
-      <CategoryHero category={category} />
+      <CategoryHero category={category} locale={category.locale} />
       <Container>
         <div className="flex flex-col lg:flex-row gap-8 pt-8 pb-12">
           {/* Main content */}
@@ -52,7 +54,11 @@ export default async function CategoryPage({ params }: PageProps) {
             <Breadcrumbs items={breadcrumbs} />
             <div className="space-y-8 mt-4">
               {products.map((product) => (
-                <ProductRankCard key={product.slug} product={product} />
+                <ProductRankCard
+                  key={product.slug}
+                  product={product}
+                  locale={category.locale}
+                />
               ))}
             </div>
           </div>
@@ -62,6 +68,7 @@ export default async function CategoryPage({ params }: PageProps) {
               <CategorySidebar
                 products={products}
                 categoryName={category.name}
+                locale={category.locale}
               />
             </div>
           </div>

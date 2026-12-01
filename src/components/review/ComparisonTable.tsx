@@ -1,6 +1,7 @@
 import type { Product } from "@/types";
 import { StarRating } from "@/components/shared/StarRating";
 import Link from "next/link";
+import { getUi } from "@/lib/i18n";
 
 const COMPARISON_ROWS = [
   { key: "startingPrice", label: "Starting Price", category: "pricing" as const },
@@ -34,21 +35,24 @@ function renderValue(value: string | boolean): React.ReactNode {
 export function ComparisonTable({
   currentProduct,
   competitors,
+  locale,
 }: {
   currentProduct: Product;
   competitors: Product[];
+  locale?: string;
 }) {
+  const ui = getUi(locale);
   const allProducts = [currentProduct, ...competitors.slice(0, 2)];
 
   return (
     <div>
-      <h2 className="text-xl font-bold text-slate-900 mb-4">Compare with Competitors</h2>
+      <h2 className="text-xl font-bold text-slate-900 mb-4">{ui.compareCompetitors}</h2>
       <div className="overflow-x-auto rounded-xl border border-gray-200">
         <table className="w-full text-left">
           <thead>
             <tr className="bg-slate-50 border-b border-gray-200">
               <th className="px-4 py-3 text-sm font-semibold text-slate-700 min-w-[160px]">
-                Feature
+                {ui.feature}
               </th>
               {allProducts.map((p) => (
                 <th key={p.slug} className="px-4 py-3 text-center min-w-[120px]">
@@ -80,7 +84,7 @@ export function ComparisonTable({
             href={`/compare/${allProducts.map((p) => p.slug).join("/")}`}
             className="text-sm font-medium text-brand-600 hover:text-brand-700"
           >
-            Full Comparison &rarr;
+            {ui.fullComparison} &rarr;
           </Link>
         </div>
       )}

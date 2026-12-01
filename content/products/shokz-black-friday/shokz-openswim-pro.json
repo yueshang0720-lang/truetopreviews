@@ -1,0 +1,107 @@
+{
+  "slug": "shokz-openswim-pro",
+  "name": "Shokz OpenSwim Pro",
+  "category": "shokz-black-friday",
+  "locale": "fr",
+  "tagline": "Le casque étanche IP68 pour nager avec sa musique",
+  "description": "L'OpenSwim Pro combine une étanchéité IP68 totale, un lecteur MP3 de 32 Go intégré et le Bluetooth hors de l'eau : le seul casque Shokz pensé pour la natation et le triathlon.",
+  "longDescription": "Le Shokz OpenSwim Pro est le casque des nageurs et des triathlètes. Certifié IP68, il est conçu pour l'immersion en piscine : vous pouvez l'emporter au fond de l'eau sans limite.\n\nSon astuce ? Le Bluetooth ne traverse pas l'eau, alors Shokz y a intégré un lecteur MP3 de 32 Go. Vous chargez vos playlists et podcasts avant de plonger, et le casque les lit directement. Hors de l'eau, il repasse en mode Bluetooth classique pour la route ou la salle de sport.\n\nPendant le Black Friday sur Amazon.fr, c'est le moment de l'acheter : c'est habituellement l'un des modèles Shokz les moins soldés.",
+  "logo": "",
+  "image": "shokz-black-friday-hero.jpg",
+  "website": "https://www.shokz.com",
+  "pricing": {
+    "startingPrice": 189,
+    "priceUnit": "€",
+    "displayPrice": "À partir de 189 €",
+    "hasFreeTrial": false,
+    "hasFreeVersion": false,
+    "moneyBackGuaranteeDays": 30,
+    "regularPrice": 199
+  },
+  "ratings": {
+    "overall": 9.0,
+    "features": 9.2,
+    "easeOfUse": 8.8,
+    "pricing": 8.2,
+    "support": 8.6,
+    "reliability": 9.2
+  },
+  "pros": [
+    "Étanchéité IP68 pour la natation",
+    "MP3 32 Go intégré (sans téléphone)",
+    "Double usage piscine / route",
+    "9 h d'autonomie",
+    "Maintien sûr sous l'eau"
+  ],
+  "cons": [
+    "Bluetooth inopérant sous l'eau",
+    "Prix plus élevé",
+    "Basses modestes"
+  ],
+  "keyFeatures": [
+    {
+      "name": "IP68 natation",
+      "description": "Une étanchéité totale, pensée pour l'immersion en piscine.",
+      "icon": "shield"
+    },
+    {
+      "name": "MP3 32 Go intégré",
+      "description": "Chargez vos playlists et podcasts avant de plonger : plus besoin de téléphone.",
+      "icon": "server"
+    },
+    {
+      "name": "Bluetooth + MP3",
+      "description": "Lecteur intégré dans l'eau, Bluetooth classique sur la route.",
+      "icon": "network"
+    }
+  ],
+  "specs": {
+    "Étanchéité": "IP68 (natation)",
+    "Autonomie": "9 h",
+    "Stockage MP3": "32 Go",
+    "Bluetooth": "5.3 + lecteur MP3",
+    "Poids": "36 g"
+  },
+  "verdict": "Le Shokz OpenSwim Pro est le seul casque Shokz réellement conçu pour la natation : IP68 et lecteur MP3 intégré en font l'allié des nageurs et triathlètes. À surveiller pendant le Black Friday Amazon.fr.",
+  "faqs": [
+    {
+      "question": "Le Bluetooth fonctionne-t-il sous l'eau ?",
+      "answer": "Non, le Bluetooth ne traverse pas l'eau. Chargez vos playlists sur les 32 Go intégrés avant de nager."
+    },
+    {
+      "question": "Peut-on l'utiliser hors de l'eau ?",
+      "answer": "Oui, il fonctionne aussi en Bluetooth classique pour la route ou la salle de sport."
+    },
+    {
+      "question": "Est-il vraiment étanche ?",
+      "answer": "Oui, certifié IP68, il est conçu pour l'immersion en piscine."
+    }
+  ],
+  "awards": [
+    {
+      "tier": "bronze",
+      "label": "Meilleur pour la natation",
+      "description": "Le casque étanche des nageurs et triathlètes"
+    }
+  ],
+  "lastUpdated": "2026-11-15T00:00:00Z",
+  "reviewDate": "2026-11-15T00:00:00Z",
+  "author": {
+    "name": "Sarah Mitchell",
+    "title": "Rédactrice techno senior",
+    "bio": "Sarah teste des produits pour TrueTopReviews depuis plus de 7 ans.",
+    "avatar": "sarah-mitchell.jpg"
+  },
+  "affiliateUrl": "https://pboost.me/g6Kukaxa",
+  "comparisonData": {},
+  "seoMeta": {
+    "title": "Shokz OpenSwim Pro Black Friday : offre Amazon.fr natation (2026)",
+    "description": "Shokz OpenSwim Pro en promo Black Friday sur Amazon.fr : casque étanche IP68, MP3 32 Go et avis. Vérifiez l'offre en direct.",
+    "keywords": [
+      "Shokz OpenSwim Pro Black Friday",
+      "OpenSwim Pro promo Amazon",
+      "casque natation étanche"
+    ],
+    "ogImage": "/images/shokz-black-friday-hero.jpg"
+  }
+}

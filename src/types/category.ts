@@ -3,6 +3,7 @@ import type { SEOMeta } from "./product";
 export interface Category {
   slug: string;
   name: string;
+  locale?: string;
   description: string;
   longDescription: string;
   icon: string;

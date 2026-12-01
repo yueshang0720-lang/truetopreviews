@@ -1,0 +1,107 @@
+{
+  "slug": "shokz-openfit-2",
+  "name": "Shokz OpenFit 2",
+  "category": "shokz-black-friday",
+  "locale": "fr",
+  "tagline": "Le casque open-ear le plus confortable pour la journée",
+  "description": "L'OpenFit 2 diffuse le son par conduction aérienne (sans vibration) avec un confort exceptionnel, des basses riches et jusqu'à 40 h d'autonomie totale avec le boîtier.",
+  "longDescription": "Le Shokz OpenFit 2 est notre casque open-ear préféré pour un port quotidien. Contrairement à la conduction osseuse, il utilise de petits haut-parleurs dirigés vers le conduit auditif : aucun contact avec les os, aucune vibration, et des basses nettement plus riches.\n\nSon confort est remarquable : on oublie qu'on le porte, même après huit heures au bureau. Comptez 9 h d'écoute par charge et jusqu'à 40 h au total avec le boîtier, de quoi tenir une à deux semaines sans recharger.\n\nSur Amazon.fr pendant le Black Friday, c'est un excellent choix pour le télétravail, les trajets et le fitness, avec la livraison Prime et les retours prolongés.",
+  "logo": "",
+  "image": "shokz-openfit-hero.jpg",
+  "website": "https://www.shokz.com",
+  "pricing": {
+    "startingPrice": 159,
+    "priceUnit": "€",
+    "displayPrice": "À partir de 159 €",
+    "hasFreeTrial": false,
+    "hasFreeVersion": false,
+    "moneyBackGuaranteeDays": 30,
+    "regularPrice": 179
+  },
+  "ratings": {
+    "overall": 9.1,
+    "features": 9.0,
+    "easeOfUse": 9.4,
+    "pricing": 8.4,
+    "support": 8.6,
+    "reliability": 9.1
+  },
+  "pros": [
+    "Confort exceptionnel toute la journée",
+    "Sans vibration — conduction aérienne",
+    "Basses plus riches qu'en conduction osseuse",
+    "9 h par charge, 40 h avec le boîtier",
+    "Appels clairs"
+  ],
+  "cons": [
+    "Pas de réduction de bruit active",
+    "Fuite sonore à volume élevé",
+    "Non pensé pour la natation"
+  ],
+  "keyFeatures": [
+    {
+      "name": "Confort open-ear",
+      "description": "Un port ultra-léger que l'on oublie, même après huit heures de travail.",
+      "icon": "layers"
+    },
+    {
+      "name": "9 h + 40 h de boîtier",
+      "description": "Une à deux semaines d'autonomie totale sans penser à recharger.",
+      "icon": "zap"
+    },
+    {
+      "name": "Appels clairs",
+      "description": "Des micros orientés vers la bouche pour des conversations nettes en télétravail.",
+      "icon": "network"
+    }
+  ],
+  "specs": {
+    "Technologie": "Open-ear (conduction aérienne)",
+    "Autonomie": "9 h (+40 h boîtier)",
+    "Étanchéité": "IP54",
+    "Bluetooth": "5.3",
+    "Poids": "9,5 g"
+  },
+  "verdict": "Le Shokz OpenFit 2 est le casque à choisir si vous le portez toute la journée : confort exceptionnel, basses riches et oreilles libres. Une offre Black Friday Amazon.fr à ne pas manquer.",
+  "faqs": [
+    {
+      "question": "Quelle différence avec la conduction osseuse ?",
+      "answer": "L'OpenFit 2 diffuse le son par de petits haut-parleurs dirigés vers le conduit auditif : basses plus riches, sans vibration, tout en gardant les oreilles libres."
+    },
+    {
+      "question": "Est-il adapté au sport ?",
+      "answer": "Oui pour le fitness, la marche et les trajets. Pour la natation, il faut se tourner vers l'OpenSwim Pro."
+    },
+    {
+      "question": "Quelle autonomie réelle ?",
+      "answer": "Environ 9 h par charge et jusqu'à 40 h au total avec le boîtier de charge."
+    }
+  ],
+  "awards": [
+    {
+      "tier": "silver",
+      "label": "Meilleur confort",
+      "description": "Le plus confortable pour un port quotidien"
+    }
+  ],
+  "lastUpdated": "2026-11-15T00:00:00Z",
+  "reviewDate": "2026-11-15T00:00:00Z",
+  "author": {
+    "name": "Sarah Mitchell",
+    "title": "Rédactrice techno senior",
+    "bio": "Sarah teste des produits pour TrueTopReviews depuis plus de 7 ans.",
+    "avatar": "sarah-mitchell.jpg"
+  },
+  "affiliateUrl": "https://pboost.me/g6Kukaxa",
+  "comparisonData": {},
+  "seoMeta": {
+    "title": "Shokz OpenFit 2 Black Friday : offre Amazon.fr et avis (2026)",
+    "description": "Shokz OpenFit 2 en promo Black Friday sur Amazon.fr : confort open-ear, autonomie et prix. Vérifiez l'offre en direct.",
+    "keywords": [
+      "Shokz OpenFit 2 Black Friday",
+      "OpenFit 2 promo Amazon",
+      "écouteurs open ear soldés"
+    ],
+    "ogImage": "/images/products/shokz-openfit-hero.jpg"
+  }
+}

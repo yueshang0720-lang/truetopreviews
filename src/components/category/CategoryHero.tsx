@@ -1,13 +1,18 @@
+import { getUi } from "@/lib/i18n";
+
 export function CategoryHero({
   category,
+  locale,
 }: {
   category: { name: string; longDescription: string; testingCriteria: string[] };
+  locale?: string;
 }) {
+  const ui = getUi(locale);
   return (
     <section className="bg-gradient-to-b from-brand-900 to-brand-800 text-white py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h1 className="text-3xl sm:text-4xl font-extrabold">
-          Best {category.name} of 2026
+          {ui.heroTitle(category.name)}
         </h1>
         <p className="mt-4 text-lg text-brand-100 max-w-3xl leading-relaxed">
           {category.longDescription}

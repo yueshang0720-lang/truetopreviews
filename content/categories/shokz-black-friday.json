@@ -1,0 +1,33 @@
+{
+  "slug": "shokz-black-friday",
+  "name": "Shokz Black Friday",
+  "locale": "fr",
+  "description": "Les meilleures offres Shokz du Black Friday sur Amazon.fr : casques à conduction osseuse et open-ear OpenRun Pro 2, OpenFit 2, OpenSwim Pro et OpenDots 2.",
+  "longDescription": "Shokz ne brade presque jamais ses casques. Le Black Friday — et la Cyber Week qui suit — est donc le moment idéal pour s'équiper en conduction osseuse ou en open-ear à prix réduit. Sur Amazon.fr, vous profitez en plus de la livraison Prime rapide et des retours prolongés pour les fêtes. Nous avons classé les 4 modèles phares (OpenRun Pro 2, OpenFit 2, OpenSwim Pro et OpenDots 2) pour vous aider à choisir la meilleure offre du moment. Prix indicatifs constatés pendant le Black Friday : vérifiez le tarif en direct sur Amazon avant de finaliser votre achat.",
+  "icon": "",
+  "image": "shokz-black-friday-hero.jpg",
+  "products": [
+    "shokz-openrun-pro-2",
+    "shokz-openfit-2",
+    "shokz-openswim-pro",
+    "shokz-opendots-2"
+  ],
+  "buyingGuideIntro": "Nous avons comparé les 4 casques Shokz phares du Black Friday sur Amazon.fr : confort, qualité audio, autonomie et étanchéité.",
+  "testingCriteria": [
+    "Confort de port",
+    "Qualité audio",
+    "Autonomie",
+    "Étanchéité",
+    "Rapport qualité-prix"
+  ],
+  "seoMeta": {
+    "title": "Meilleures offres Shokz Black Friday 2026 sur Amazon.fr | TrueTopReviews",
+    "description": "Les meilleures offres Shokz Black Friday sur Amazon.fr : OpenRun Pro 2, OpenFit 2, OpenSwim Pro et OpenDots 2 comparés. Vérifiez le prix en direct.",
+    "keywords": [
+      "Shokz Black Friday Amazon",
+      "offre Shokz Amazon fr",
+      "casque conduction osseuse promo",
+      "Shokz OpenRun Pro 2 Black Friday"
+    ]
+  }
+}

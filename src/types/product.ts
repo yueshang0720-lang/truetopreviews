@@ -62,6 +62,7 @@ export interface Product {
   slug: string;
   name: string;
   category: string;
+  locale?: string;
   tagline: string;
   description: string;
   longDescription: string;

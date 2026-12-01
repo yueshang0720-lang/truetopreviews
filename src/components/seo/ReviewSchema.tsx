@@ -1,7 +1,17 @@
 import type { Product } from "@/types";
 import { SITE_NAME } from "@/lib/constants";
 
+const CURRENCY_CODES: Record<string, string> = {
+  "$": "USD",
+  "€": "EUR",
+  "£": "GBP",
+};
+
 export function ReviewSchema({ product }: { product: Product }) {
+  const currency =
+    CURRENCY_CODES[product.pricing.priceUnit] ??
+    product.pricing.priceUnit ??
+    "USD";
   const schema = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -43,7 +53,7 @@ export function ReviewSchema({ product }: { product: Product }) {
     offers: {
       "@type": "Offer",
       price: product.pricing.startingPrice.toString(),
-      priceCurrency: "USD",
+      priceCurrency: currency,
       description: product.pricing.displayPrice,
     },
   };

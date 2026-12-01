@@ -1,0 +1,107 @@
+{
+  "slug": "shokz-opendots-2",
+  "name": "Shokz OpenDots 2",
+  "category": "shokz-black-friday",
+  "locale": "fr",
+  "tagline": "Le clip-on open-ear discret au meilleur prix",
+  "description": "L'OpenDots 2 se clipse sur l'oreille, diffuse un son Dolby Audio surprenant pour son format et offre le meilleur rapport qualité-prix de la gamme Shokz pendant le Black Friday.",
+  "longDescription": "Le Shokz OpenDots 2 est le choix malin de la gamme. Son format clip-on discret se porte comme un accessoire et se glisse dans la poche, parfait pour ceux qui trouvent les arceaux ou les crochets encombrants.\n\nMalgré sa petite taille, il délivre un son étonnamment riche grâce à la compatibilité Dolby Audio, tout en laissant les oreilles libres. Comptez 8 h par charge et jusqu'à 24 h avec le boîtier.\n\nPendant le Black Friday sur Amazon.fr, c'est la porte d'entrée idéale dans l'écosystème Shokz : le meilleur rapport qualité-prix de notre comparatif.",
+  "logo": "",
+  "image": "shokz-black-friday-hero.jpg",
+  "website": "https://www.shokz.com",
+  "pricing": {
+    "startingPrice": 129,
+    "priceUnit": "€",
+    "displayPrice": "À partir de 129 €",
+    "hasFreeTrial": false,
+    "hasFreeVersion": false,
+    "moneyBackGuaranteeDays": 30,
+    "regularPrice": 149
+  },
+  "ratings": {
+    "overall": 8.7,
+    "features": 8.8,
+    "easeOfUse": 8.9,
+    "pricing": 9.0,
+    "support": 8.4,
+    "reliability": 8.7
+  },
+  "pros": [
+    "Format clip-on ultra-discret",
+    "Dolby Audio pour un petit format",
+    "Très léger et agréable à porter",
+    "Excellent rapport qualité-prix",
+    "Recharge rapide"
+  ],
+  "cons": [
+    "Autonomie plus limitée",
+    "Maintien selon la morphologie",
+    "Pas pour la natation"
+  ],
+  "keyFeatures": [
+    {
+      "name": "Dolby Audio",
+      "description": "Un son étonnamment riche pour un format aussi compact.",
+      "icon": "zap"
+    },
+    {
+      "name": "Ultra-léger clip-on",
+      "description": "Se clipse sur l'oreille comme un accessoire, sans arceau ni crochet.",
+      "icon": "layers"
+    },
+    {
+      "name": "Usage urbain",
+      "description": "Écoutez musique et podcasts en restant attentif à ce qui vous entoure.",
+      "icon": "map-pin"
+    }
+  ],
+  "specs": {
+    "Format": "Clip-on open-ear",
+    "Autonomie": "8 h (+24 h boîtier)",
+    "Audio": "Dolby Audio",
+    "Bluetooth": "5.3",
+    "Poids": "7 g"
+  },
+  "verdict": "Le Shokz OpenDots 2 est le meilleur rapport qualité-prix de la gamme Shokz : compact, discret et étonnamment musical. Une excellente première offre à saisir pendant le Black Friday Amazon.fr.",
+  "faqs": [
+    {
+      "question": "Comment se porte l'OpenDots 2 ?",
+      "answer": "Il se clipse directement sur l'oreille, comme un accessoire discret."
+    },
+    {
+      "question": "Quelle autonomie ?",
+      "answer": "Environ 8 h par charge, jusqu'à 24 h avec le boîtier de charge."
+    },
+    {
+      "question": "Le son est-il bon ?",
+      "answer": "Oui pour un si petit format, grâce à la compatibilité Dolby Audio."
+    }
+  ],
+  "awards": [
+    {
+      "tier": "excellence",
+      "label": "Meilleur rapport qualité-prix",
+      "description": "La porte d'entrée idéale dans la gamme Shokz"
+    }
+  ],
+  "lastUpdated": "2026-11-15T00:00:00Z",
+  "reviewDate": "2026-11-15T00:00:00Z",
+  "author": {
+    "name": "Sarah Mitchell",
+    "title": "Rédactrice techno senior",
+    "bio": "Sarah teste des produits pour TrueTopReviews depuis plus de 7 ans.",
+    "avatar": "sarah-mitchell.jpg"
+  },
+  "affiliateUrl": "https://pboost.me/g6Kukaxa",
+  "comparisonData": {},
+  "seoMeta": {
+    "title": "Shokz OpenDots 2 Black Friday : offre Amazon.fr et avis (2026)",
+    "description": "Shokz OpenDots 2 en promo Black Friday sur Amazon.fr : clip-on open-ear, Dolby Audio et prix. Vérifiez l'offre en direct.",
+    "keywords": [
+      "Shokz OpenDots 2 Black Friday",
+      "OpenDots 2 promo Amazon",
+      "écouteurs clip on open ear"
+    ],
+    "ogImage": "/images/shokz-black-friday-hero.jpg"
+  }
+}

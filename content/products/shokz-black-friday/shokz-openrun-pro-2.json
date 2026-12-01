@@ -1,0 +1,108 @@
+{
+  "slug": "shokz-openrun-pro-2",
+  "name": "Shokz OpenRun Pro 2",
+  "category": "shokz-black-friday",
+  "locale": "fr",
+  "tagline": "Le casque à conduction osseuse de référence pour courir",
+  "description": "Le Shokz OpenRun Pro 2 associe la conduction osseuse à la technologie DualPitch™ pour des basses enfin présentes, 12 h d'autonomie et une sécurité open-ear inégalée en course comme à vélo.",
+  "longDescription": "Le Shokz OpenRun Pro 2 est notre casque à conduction osseuse préféré pour la course à pied et le vélo. Sa technologie DualPitch™ ajoute un second transducteur à air aux transducteurs osseux classiques : les basses gagnent en profondeur, sans jamais boucher vos oreilles.\n\nAvec 12 h d'autonomie réelle, vous couvrez une semaine d'entraînements sans penser à recharger, et la charge rapide donne 1,5 h d'écoute en 5 minutes. Son arceau arrière maintient parfaitement le casque pendant l'effort tout en vous laissant entendre la circulation — un argument sécurité majeur pour le sport en extérieur.\n\nPendant le Black Friday sur Amazon.fr, c'est l'occasion de l'obtenir à prix réduit, avec la livraison Prime et les retours prolongés pour les fêtes.",
+  "logo": "",
+  "image": "shokz-openrun-pro-hero.jpg",
+  "website": "https://www.shokz.com",
+  "pricing": {
+    "startingPrice": 179,
+    "priceUnit": "€",
+    "displayPrice": "À partir de 179 €",
+    "hasFreeTrial": false,
+    "hasFreeVersion": false,
+    "moneyBackGuaranteeDays": 30,
+    "regularPrice": 199
+  },
+  "ratings": {
+    "overall": 9.4,
+    "features": 9.3,
+    "easeOfUse": 9.2,
+    "pricing": 8.6,
+    "support": 8.7,
+    "reliability": 9.4
+  },
+  "pros": [
+    "Sécurité open-ear en courant ou à vélo",
+    "DualPitch™ : des basses enfin présentes",
+    "12 h d'autonomie réelle",
+    "Maintien impeccable pendant l'effort",
+    "Charge rapide : 5 min = 1,5 h"
+  ],
+  "cons": [
+    "Basses limitées en environnement bruyant",
+    "IP55 : résistant mais pas étanche",
+    "Prix premium"
+  ],
+  "keyFeatures": [
+    {
+      "name": "DualPitch™ + conduction osseuse",
+      "description": "Un second transducteur apporte des basses plus profondes tout en gardant les oreilles libres.",
+      "icon": "zap"
+    },
+    {
+      "name": "12 h d'autonomie",
+      "description": "Une semaine d'entraînements sans recharger, avec charge rapide 5 min = 1,5 h.",
+      "icon": "infinity"
+    },
+    {
+      "name": "Sécurité open-ear",
+      "description": "Vous restez conscient de la circulation et de votre environnement pendant l'effort.",
+      "icon": "shield"
+    }
+  ],
+  "specs": {
+    "Technologie": "Conduction osseuse DualPitch™",
+    "Autonomie": "12 h",
+    "Étanchéité": "IP55",
+    "Bluetooth": "5.3",
+    "Charge rapide": "5 min = 1,5 h",
+    "Poids": "30 g"
+  },
+  "verdict": "Le Shokz OpenRun Pro 2 est notre choix n°1 pour les coureurs et cyclistes : le meilleur compromis entre sécurité open-ear, basses et autonomie. Pendant le Black Friday, c'est l'offre à saisir en priorité sur Amazon.fr.",
+  "faqs": [
+    {
+      "question": "L'OpenRun Pro 2 est-il étanche ?",
+      "answer": "Non, il est certifié IP55 : il résiste à la sueur et à la pluie, mais pas à l'immersion. Pour nager, choisissez plutôt l'OpenSwim Pro."
+    },
+    {
+      "question": "Peut-on le porter avec des lunettes ?",
+      "answer": "Oui. L'arceau passe derrière la nuque et n'entre pas en conflit avec les branches de lunettes."
+    },
+    {
+      "question": "Quelle est l'autonomie réelle ?",
+      "answer": "Environ 12 h en usage normal. La charge rapide offre 1,5 h d'écoute après seulement 5 minutes."
+    }
+  ],
+  "awards": [
+    {
+      "tier": "gold",
+      "label": "Meilleur choix",
+      "description": "Le meilleur casque Shokz pour le running"
+    }
+  ],
+  "lastUpdated": "2026-11-15T00:00:00Z",
+  "reviewDate": "2026-11-15T00:00:00Z",
+  "author": {
+    "name": "Sarah Mitchell",
+    "title": "Rédactrice techno senior",
+    "bio": "Sarah teste des produits pour TrueTopReviews depuis plus de 7 ans.",
+    "avatar": "sarah-mitchell.jpg"
+  },
+  "affiliateUrl": "https://pboost.me/g6Kukaxa",
+  "comparisonData": {},
+  "seoMeta": {
+    "title": "Shokz OpenRun Pro 2 Black Friday : meilleure offre Amazon.fr (2026)",
+    "description": "Shokz OpenRun Pro 2 en promo Black Friday sur Amazon.fr : prix, avis, autonomie et comparatif. Vérifiez l'offre en direct.",
+    "keywords": [
+      "Shokz OpenRun Pro 2 Black Friday",
+      "OpenRun Pro 2 promo Amazon",
+      "casque conduction osseuse soldé"
+    ],
+    "ogImage": "/images/products/shokz-openrun-pro-hero.jpg"
+  }
+}

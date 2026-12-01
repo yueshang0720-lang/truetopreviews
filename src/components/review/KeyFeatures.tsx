@@ -1,4 +1,5 @@
 import type { Feature } from "@/types";
+import { getUi } from "@/lib/i18n";
 
 const ICON_MAP: Record<string, string> = {
   shield: "🛡️",
@@ -13,10 +14,17 @@ const ICON_MAP: Record<string, string> = {
   refresh: "🔄",
 };
 
-export function KeyFeatures({ features }: { features: Feature[] }) {
+export function KeyFeatures({
+  features,
+  locale,
+}: {
+  features: Feature[];
+  locale?: string;
+}) {
+  const ui = getUi(locale);
   return (
     <div>
-      <h2 className="text-xl font-bold text-slate-900 mb-6">Key Features</h2>
+      <h2 className="text-xl font-bold text-slate-900 mb-6">{ui.keyFeatures}</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         {features.map((feature, i) => (
           <div

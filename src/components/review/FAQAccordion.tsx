@@ -2,14 +2,22 @@
 
 import { useState } from "react";
 import type { FAQ } from "@/types";
+import { getUi } from "@/lib/i18n";
 
-export function FAQAccordion({ faqs }: { faqs: FAQ[] }) {
+export function FAQAccordion({
+  faqs,
+  locale,
+}: {
+  faqs: FAQ[];
+  locale?: string;
+}) {
+  const ui = getUi(locale);
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
     <div>
       <h2 className="text-xl font-bold text-slate-900 mb-4">
-        Frequently Asked Questions
+        {ui.faqTitle}
       </h2>
       <div className="space-y-2">
         {faqs.map((faq, i) => {

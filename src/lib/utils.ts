@@ -1,5 +1,7 @@
-export function formatDate(isoString: string): string {
-  return new Date(isoString).toLocaleDateString("en-US", {
+import { getUi } from "./i18n";
+
+export function formatDate(isoString: string, locale?: string): string {
+  return new Date(isoString).toLocaleDateString(locale === "fr" ? "fr-FR" : "en-US", {
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -60,15 +62,16 @@ export function getRankBadgeColor(rank: number): {
   }
 }
 
-export function getRankLabel(rank: number): string {
+export function getRankLabel(rank: number, locale?: string): string {
+  const ui = getUi(locale);
   switch (rank) {
     case 1:
-      return "Best Overall";
+      return ui.rankBestOverall;
     case 2:
-      return "Runner Up";
+      return ui.rankRunnerUp;
     case 3:
-      return "Also Great";
+      return ui.rankAlsoGreat;
     default:
-      return `Rank #${rank}`;
+      return ui.rankN(rank);
   }
 }

@@ -3,38 +3,19 @@ import Link from "next/link";
 import { Card, Badge } from "@/components/ui";
 import { StarRating, RatingBadge } from "@/components/shared/StarRating";
 import { getRankBadgeColor, getRankLabel } from "@/lib/utils";
+import { getUi } from "@/lib/i18n";
 
-export function CategoryHero({ category }: { category: { name: string; longDescription: string; testingCriteria: string[] } }) {
-  return (
-    <section className="bg-gradient-to-b from-brand-900 to-brand-800 text-white py-12">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl sm:text-4xl font-extrabold">
-          Best {category.name} of 2026
-        </h1>
-        <p className="mt-4 text-lg text-brand-100 max-w-3xl leading-relaxed">
-          {category.longDescription}
-        </p>
-        {category.testingCriteria.length > 0 && (
-          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {category.testingCriteria.map((criterion, i) => (
-              <div key={i} className="flex items-start gap-3 bg-white/10 rounded-lg p-4">
-                <svg className="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                </svg>
-                <span className="text-sm text-brand-100">{criterion}</span>
-              </div>
-            ))}
-          </div>
-        )}
-      </div>
-    </section>
-  );
-}
-
-export function ProductRankCard({ product }: { product: Product }) {
+export function ProductRankCard({
+  product,
+  locale,
+}: {
+  product: Product;
+  locale?: string;
+}) {
+  const ui = getUi(locale);
   const rank = product.rank ?? 0;
   const colors = getRankBadgeColor(rank);
-  const label = getRankLabel(rank);
+  const label = getRankLabel(rank, locale);
   const isTop3 = rank <= 3;
 
   return (
@@ -79,7 +60,7 @@ export function ProductRankCard({ product }: { product: Product }) {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
             <div>
               <h4 className="text-xs font-semibold text-green-700 uppercase tracking-wide mb-2">
-                Pros
+                {ui.pros}
               </h4>
               <ul className="space-y-1">
                 {product.pros.slice(0, 3).map((pro, i) => (
@@ -94,7 +75,7 @@ export function ProductRankCard({ product }: { product: Product }) {
             </div>
             <div>
               <h4 className="text-xs font-semibold text-red-700 uppercase tracking-wide mb-2">
-                Cons
+                {ui.cons}
               </h4>
               <ul className="space-y-1">
                 {product.cons.slice(0, 3).map((con, i) => (
@@ -125,7 +106,7 @@ export function ProductRankCard({ product }: { product: Product }) {
             <RatingBadge score={product.ratings.overall} size="lg" />
             <div className="text-center">
               <StarRating rating={product.ratings.overall} size="sm" />
-              <div className="text-xs text-slate-400 mt-1">Overall Rating</div>
+              <div className="text-xs text-slate-400 mt-1">{ui.overallRating}</div>
             </div>
           </div>
           <div className="text-center">
@@ -138,13 +119,13 @@ export function ProductRankCard({ product }: { product: Product }) {
               rel="nofollow sponsored noopener"
               className="mt-2 inline-flex w-full items-center justify-center px-5 py-2.5 bg-brand-600 text-white text-sm font-semibold rounded-lg hover:bg-brand-700 transition-colors shadow-sm"
             >
-              Visit Site
+              {ui.visitSite}
             </a>
             <Link
               href={`/reviews/${product.slug}`}
               className="mt-1 block text-xs text-brand-600 hover:text-brand-700"
             >
-              Read Full Review &rarr;
+              {ui.readFullReview} &rarr;
             </Link>
           </div>
         </div>
